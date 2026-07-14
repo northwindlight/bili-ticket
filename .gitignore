@@ -1,0 +1,22 @@
+# Cookie files (contain SESSDATA — never commit)
+*.txt
+
+# Chrome profile
+.bili_profile/
+chrome-profile/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Virtual env
+.venv/
+venv/

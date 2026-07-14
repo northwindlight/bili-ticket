@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bili-ticket"
+version = "1.0.0"
+description = "B站 cookie 自动续期 + 视频下载工具（纯 Python，无头 Chromium）"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "northwindlight" }
+]
+keywords = ["bilibili", "cookie", "renewal", "yt-dlp", "bili-ticket"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Utilities",
+]
+requires-python = ">=3.11"
+dependencies = [
+    "playwright",
+]
+
+[project.scripts]
+bili-ticket = "bili_ticket.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/northwindlight/bili-ticket"
+Repository = "https://github.com/northwindlight/bili-ticket"
+
+[tool.setuptools.packages.find]
+include = ["bili_ticket*"]
